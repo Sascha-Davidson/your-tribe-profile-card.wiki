@@ -1,7 +1,6 @@
 **CSS Basics - breakdown schets met pseudo-code**
 
 **CSS Basics - css selectors:**
-
 Bijvoorbeeld:
 
 .card{ } of img{ } #img{ }
