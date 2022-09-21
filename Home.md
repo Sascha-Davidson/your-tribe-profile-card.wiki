@@ -1,6 +1,7 @@
 **CSS Basics - breakdown schets met pseudo-code**
 
 **CSS Basics - css selectors:**
+
 Bijvoorbeeld:
 
 .card{ } of img{ } #img{ }
@@ -18,6 +19,7 @@ Bijvoorbeeld:
 Alle html elementen met de class 'card' krijgen op deze manier orange tekst kleur en het lettertype monsterrat.
 
 **CSS Basics - CSS Properties:**
+
 Bijvoorbeeld:
 
 .section{ color: orange; font-family: monsterrat; }
